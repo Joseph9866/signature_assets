@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice INV-2026-001 — Julius Maingi</title>
+    <style>
+        :root {
+            --primary-dark: #1a1a1a;
+            --accent: #333333;
+            --light-gray: #f9f9f9;
+            --border-color: #eeeeee;
+        }
+
+        @page {
+            size: A4;
+            margin: 0;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--primary-dark);
+            background-color: #ffffff;
+            line-height: 1.4;
+        }
+
+        .invoice-wrapper {
+            width: 210mm;
+            min-height: 297mm;
+            padding: 20mm;
+            margin: auto;
+            box-sizing: border-box;
+        }
+
+        /* Header Section */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 50px;
+        }
+
+        .provider-info h1 {
+            margin: 0;
+            font-size: 24px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .provider-info p {
+            margin: 4px 0;
+            font-size: 14px;
+            color: #555;
+        }
+
+        .invoice-title-box {
+            text-align: right;
+        }
+
+        .invoice-title-box h2 {
+            margin: 0;
+            font-size: 32px;
+            font-weight: 900;
+            color: var(--primary-dark);
+            letter-spacing: 1px;
+        }
+
+        /* Meta Data Grid */
+        .meta-container {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 40px;
+        }
+
+        .billed-to h3, .meta-item h3 {
+            font-size: 11px;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 8px;
+            letter-spacing: 1px;
+        }
+
+        .billed-to p {
+            margin: 2px 0;
+            font-weight: bold;
+            font-size: 15px;
+        }
+
+        .meta-details {
+            display: grid;
+            grid-template-columns: repeat(3, 120px);
+            gap: 20px;
+            text-align: right;
+        }
+
+        .meta-item p {
+            margin: 0;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        /* Table Styling */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+
+        th {
+            text-align: left;
+            padding: 12px;
+            border-bottom: 2px solid var(--primary-dark);
+            font-size: 12px;
+            text-transform: uppercase;
+            color: #555;
+        }
+
+        td {
+            padding: 15px 12px;
+            border-bottom: 1px solid var(--border-color);
+            vertical-align: top;
+            font-size: 14px;
+        }
+
+        .col-qty { width: 60px; text-align: center; }
+        .col-amount { width: 120px; text-align: right; }
+
+        /* Summary Section */
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+        }
+
+        .payment-info {
+            width: 50%;
+        }
+
+        .payment-info h4 {
+            font-size: 12px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            color: #555;
+        }
+
+        .payment-box {
+            background-color: var(--light-gray);
+            padding: 15px;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        .summary-box {
+            width: 250px;
+        }
+
+        .summary-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            font-size: 14px;
+        }
+
+        .summary-row.total {
+            border-top: 2px solid var(--primary-dark);
+            margin-top: 10px;
+            padding-top: 12px;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .summary-row.balance {
+            color: #d32f2f; /* Highlight balance due */
+        }
+
+        /* Bottom Footer */
+        .bottom-thanks {
+            margin-top: 80px;
+            text-align: center;
+            border-top: 1px solid var(--border-color);
+            padding-top: 20px;
+            font-size: 12px;
+            color: #888;
+        }
+
+        @media print {
+            body { background: none; }
+            .invoice-wrapper { margin: 0; box-shadow: none; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="invoice-wrapper">
+    <div class="header">
+        <div class="provider-info">
+            <h1>Julius Maingi</h1> [cite: 1]
+            <p>AI Creative Content | maingijulius001@gmail.com</p> [cite: 2]
+        </div>
+        <div class="invoice-title-box">
+            <h2>INVOICE</h2> [cite: 7]
+        </div>
+    </div>
+
+    <div class="meta-container">
+        <div class="billed-to">
+            <h3>BILLED TO</h3> [cite: 3]
+            <p>Digital Nomads Kenya</p> [cite: 4]
+            <p style="font-weight: normal; color: #666;">Nairobi, Kenya</p> [cite: 5]
+        </div>
+        <div class="meta-details">
+            <div class="meta-item">
+                <h3>INVOICE NO</h3> [cite: 9]
+                <p>INV-2026-001</p> [cite: 8]
+            </div>
+            <div class="meta-item">
+                <h3>DATE</h3> [cite: 11]
+                <p>25 March 2026</p> [cite: 10]
+            </div>
+            <div class="meta-item">
+                <h3>DUE DATE</h3> [cite: 13]
+                <p>Upon receipt</p> [cite: 12]
+            </div>
+        </div>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Description</th>
+                <th class="col-qty">Qty</th>
+                <th class="col-amount">Amount</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>
+                    <strong>Teasers</strong><br>
+                    <small style="color: #666;">Kariokor Memorial Festival</small> [cite: 6]
+                </td>
+                <td class="col-qty">2</td>
+                <td class="col-amount">—</td>
+            </tr>
+            <tr>
+                <td>
+                    <strong>Trailer Ads (5-6 min)</strong><br>
+                    <small style="color: #666;">Kariokor Memorial Festival</small> [cite: 6]
+                </td>
+                <td class="col-qty">2</td>
+                <td class="col-amount">—</td>
+            </tr>
+            <tr>
+                <td>
+                    <strong>AI Creative Content Package</strong><br>
+                    <small style="color: #666;">Full production package</small> [cite: 6]
+                </td>
+                <td class="col-qty">1</td>
+                <td class="col-amount">KSH 65,000</td> [cite: 6]
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="footer-content">
+        <div class="payment-info">
+            <h4>PAYMENT DETAILS</h4> [cite: 14]
+            <div class="payment-box">
+                <p style="margin: 0 0 5px 0;"><strong>Method:</strong> M-PESA</p> [cite: 14]
+                <p style="margin: 0 0 5px 0;"><strong>Number:</strong> 0705 494 094</p> [cite: 15]
+                <p style="margin: 0;"><strong>Account:</strong> Julius Irungu</p> [cite: 16]
+            </div>
+        </div>
+
+        <div class="summary-box">
+            <div class="summary-row">
+                <span>Total Quote</span> [cite: 17]
+                <span>KSH 65,000</span> [cite: 17]
+            </div>
+            <div class="summary-row">
+                <span>Deposit Paid</span> [cite: 17]
+                <span>KSH 20,000</span> [cite: 17]
+            </div>
+            <div class="summary-row total balance">
+                <span>Balance Due</span> [cite: 17]
+                <span>KSH 45,000</span> [cite: 17]
+            </div>
+        </div>
+    </div>
+
+    <div class="bottom-thanks">
+        <p>Thank you for your business, Julius Maingi | maingijulius001@gmail.com</p> [cite: 18]
+        <p style="font-size: 10px; margin-top: 5px;">AI Creative Content Services Julius Maingi 2026</p> [cite: 19]
+    </div>
+</div>
+
+</body>
+</html>
